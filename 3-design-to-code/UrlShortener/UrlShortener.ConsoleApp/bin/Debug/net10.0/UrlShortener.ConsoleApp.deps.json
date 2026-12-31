@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "UrlShortener.ConsoleApp/1.0.0": {
+        "dependencies": {
+          "UrlShortener.Core": "1.0.0"
+        },
+        "runtime": {
+          "UrlShortener.ConsoleApp.dll": {}
+        }
+      },
+      "UrlShortener.Core/1.0.0": {
+        "runtime": {
+          "UrlShortener.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UrlShortener.ConsoleApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UrlShortener.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
